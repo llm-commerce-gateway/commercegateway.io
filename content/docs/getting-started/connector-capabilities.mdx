@@ -32,7 +32,7 @@ Nothing below is independently platform-validated.
 
 ## `create_order` (source — not independently validated)
 
-- **Shopify Storefront:** the connector still calls Storefront **`checkoutCreate`** and returns a checkout URL. That is **handoff**, not a paid completed order. Shopify retired the legacy Checkout APIs in 2025. **Do not treat this path as operational against a currently supported Storefront API version** until Track R confirms compatibility, a Cart/`@shopify/checkout` successor, or a documented exception.
+- **Shopify Storefront:** **not available** on currently supported Storefront APIs. Source still calls retired **`checkoutCreate`**. Shopify shut off Checkout APIs on **1 April 2025**. This is a **known compatibility limitation** pending Track R Cart API repair — not an operational checkout.
 - **WooCommerce:** REST order (`set_paid: false` unless you take payment separately).
 - **BigCommerce:** REST order.
 
@@ -49,4 +49,4 @@ Nothing below is independently platform-validated.
 - ERP / WMS / PO / shipment / demand-forecast tools on these storefront connectors.
 - Independent live connector certification for rc.2.
 
-Canonical file in the OSS repo: `packages/commerce-gateway-connectors/CONNECTOR_CAPABILITY.md`.
+Canonical matrix is Forge-owned (`packages/commerce-gateway-connectors/CONNECTOR_CAPABILITY.md` in `bd-forge-main`). This page is the public developer quote surface.
