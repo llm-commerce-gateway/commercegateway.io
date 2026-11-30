@@ -1,0 +1,52 @@
+---
+title: "Connector capabilities"
+description: "What each OSS connector implements in source. Normalized MCP names do not mean identical backend behavior or independent validation."
+section: "Getting Started"
+---
+
+Connectors in `@commercegateway/commerce-gateway-connectors` (`1.0.0-rc.2`). This is **not** Shopify UCP (`/api/ucp/mcp`) or Shop MCP.
+
+Quote partners from this page. Same MCP **names** do not mean the same **behavior**.
+
+## How to read this matrix
+
+Three levels. Do not collapse them.
+
+1. **Implemented in source** — code exists in the connector package.
+2. **Validated in gateway or mock tests** — the core gateway test suite exercises tools against mock backends. The connector package has **no** dedicated automated tests.
+3. **Independently validated against a commerce platform** — sandbox or live storefront confirmation. **Not established** for this release. Track R owns that evidence.
+
+Nothing below is independently platform-validated.
+
+## All three: catalog (source)
+
+`search_products`, `get_product_details`, and buyer-safe availability on product/variant fields are implemented against Shopify Storefront GraphQL, WooCommerce REST `wc/v3`, and BigCommerce REST v3.
+
+`get_recommendations` is a **heuristic** (search / similar type) on all three — not a merchandising engine.
+
+## Cart (source)
+
+- **Shopify Storefront:** Cart API.
+- **WooCommerce:** in-memory **session cart** (Woo has no native cart API).
+- **BigCommerce:** Cart API.
+
+## `create_order` (source — not independently validated)
+
+- **Shopify Storefront:** **not available** on currently supported Storefront APIs. Source still calls retired **`checkoutCreate`**. Shopify shut off Checkout APIs on **1 April 2025**. This is a **known compatibility limitation** pending Track R Cart API repair — not an operational checkout.
+- **WooCommerce:** REST order (`set_paid: false` unless you take payment separately).
+- **BigCommerce:** REST order.
+
+## Get order by id / number (source)
+
+- **Shopify Storefront:** **throws**. Admin API required.
+- **WooCommerce / BigCommerce:** REST orders.
+
+## Explicitly not supported
+
+- Unified multi-merchant cart, split settlement, centralized reservation.
+- Shopify UCP / Shop MCP / Catalog MCP.
+- Shopify Admin connector.
+- ERP / WMS / PO / shipment / demand-forecast tools on these storefront connectors.
+- Independent live connector certification for rc.2.
+
+Canonical matrix is Forge-owned (`packages/commerce-gateway-connectors/CONNECTOR_CAPABILITY.md` in `bd-forge-main`). This page is the public developer quote surface.
