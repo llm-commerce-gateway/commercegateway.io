@@ -10,8 +10,8 @@ export const ECOSYSTEM_STRIP =
 export const GATEWAY_ROLE_LINE =
   "Commerce Gateway is the operational connectivity layer for Better Data's hosted platform and self-hosted commerce chain deployments.";
 
-/** Public site repository. Runtime packages live under a separate Forge/npm publication path. */
-export const PUBLIC_OSS_GITHUB = "https://github.com/llm-commerce-gateway/commercegateway.io";
+/** Public OSS runtime repository (npm packages). Docs "Edit this page" stays on the site repo. */
+export const PUBLIC_OSS_GITHUB = "https://github.com/llm-commerce-gateway/llm-commerce-gateway";
 export const PUBLIC_OSS_GITHUB_RELEASES = `${PUBLIC_OSS_GITHUB}/releases`;
 export const PUBLIC_OSS_GITHUB_CONTRIBUTING = `${PUBLIC_OSS_GITHUB}/blob/main/CONTRIBUTING.md`;
 export const PUBLIC_OSS_GITHUB_ISSUES = `${PUBLIC_OSS_GITHUB}/issues`;

@@ -37,6 +37,6 @@ not a shipped OSS capability. Hosted is qualified pilots, not self-serve GA.
 - Shopify coexistence: https://commercegateway.io/docs/getting-started/shopify-and-ucp
 - For agencies: https://commercegateway.io/docs/getting-started/for-agencies
 - For software vendors: https://commercegateway.io/docs/getting-started/for-software-vendors
-- GitHub: https://github.com/llm-commerce-gateway/commercegateway.io
+- GitHub: https://github.com/llm-commerce-gateway/llm-commerce-gateway
 - npm: https://www.npmjs.com/package/@commercegateway/commerce-gateway
 - Created by: Better Data (https://betterdata.co)

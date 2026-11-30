@@ -26,7 +26,7 @@ create_order, shop_merchant, discover_merchants. Well-known capability ids
 
 - Docs: https://commercegateway.io/docs
 - Shopify coexistence: https://commercegateway.io/docs/getting-started/shopify-and-ucp
-- GitHub: https://github.com/llm-commerce-gateway/commercegateway.io
+- GitHub: https://github.com/llm-commerce-gateway/llm-commerce-gateway
 - npm: https://www.npmjs.com/package/@commercegateway/commerce-gateway
 - Created by: Better Data (https://betterdata.co)
 `;
