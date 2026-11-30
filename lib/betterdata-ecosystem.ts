@@ -16,4 +16,4 @@ export const PUBLIC_OSS_GITHUB_RELEASES = `${PUBLIC_OSS_GITHUB}/releases`;
 export const PUBLIC_OSS_GITHUB_CONTRIBUTING = `${PUBLIC_OSS_GITHUB}/blob/main/CONTRIBUTING.md`;
 export const PUBLIC_OSS_GITHUB_ISSUES = `${PUBLIC_OSS_GITHUB}/issues`;
 export const PUBLIC_OSS_GITHUB_DISCUSSIONS = `${PUBLIC_OSS_GITHUB}/discussions`;
-export const NPM_ORG = "https://www.npmjs.com/org/commercegateway";
+export const NPM_ORG = "https://www.npmjs.com/package/@commercegateway/commerce-gateway";
